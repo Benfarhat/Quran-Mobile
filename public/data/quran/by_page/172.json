@@ -1,0 +1,2600 @@
+{
+  "verses": [
+    {
+      "id": 1118,
+      "verse_number": 164,
+      "verse_key": "7:164",
+      "hizb_number": 17,
+      "rub_el_hizb_number": 68,
+      "ruku_number": 142,
+      "manzil_number": 2,
+      "sajdah_number": null,
+      "text_uthmani": "وَإِذْ قَالَتْ أُمَّةٌ مِّنْهُمْ لِمَ تَعِظُونَ قَوْمًا ۙ ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا ۖ قَالُوا۟ مَعْذِرَةً إِلَىٰ رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُونَ",
+      "text_indopak": "وَاِذۡ قَالَتۡ اُمَّةٌ مِّنۡهُمۡ لِمَ تَعِظُوۡنَ قَوۡمَاْ ​ ۙ اۨللّٰهُ مُهۡلِكُهُمۡ اَوۡ مُعَذِّبُهُمۡ عَذَابًا شَدِيۡدًا​ ؕ قَالُوۡا مَعۡذِرَةً اِلٰى رَبِّكُمۡ وَلَعَلَّهُمۡ يَتَّقُوۡنَ‏",
+      "page_number": 172,
+      "juz_number": 9,
+      "words": [
+        {
+          "id": 82280,
+          "position": 1,
+          "audio_url": "wbw/007_164_001.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭑ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭑ",
+          "translation": {
+            "text": "And when",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wa-idh",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82281,
+          "position": 2,
+          "audio_url": "wbw/007_164_002.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭒ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭒ",
+          "translation": {
+            "text": "said",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "qālat",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82282,
+          "position": 3,
+          "audio_url": "wbw/007_164_003.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭓ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭓ",
+          "translation": {
+            "text": "a community",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ummatun",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82283,
+          "position": 4,
+          "audio_url": "wbw/007_164_004.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭔ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭔ",
+          "translation": {
+            "text": "among them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "min'hum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82284,
+          "position": 5,
+          "audio_url": "wbw/007_164_005.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭕ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭕ",
+          "translation": {
+            "text": "Why",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "lima",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82285,
+          "position": 6,
+          "audio_url": "wbw/007_164_006.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭖ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭖ",
+          "translation": {
+            "text": "(do) you preach",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "taʿiẓūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82286,
+          "position": 7,
+          "audio_url": "wbw/007_164_007.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭗﭘ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭗﭘ",
+          "translation": {
+            "text": "a people",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "qawman",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82288,
+          "position": 8,
+          "audio_url": "wbw/007_164_009.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭙ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭙ",
+          "translation": {
+            "text": "(whom) Allah",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-lahu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82289,
+          "position": 9,
+          "audio_url": "wbw/007_164_010.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭚ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭚ",
+          "translation": {
+            "text": "(is going to) destroy them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "muh'likuhum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82290,
+          "position": 10,
+          "audio_url": "wbw/007_164_011.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭛ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭛ",
+          "translation": {
+            "text": "or",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "aw",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82291,
+          "position": 11,
+          "audio_url": "wbw/007_164_012.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭜ",
+          "page_number": 172,
+          "line_number": 1,
+          "text": "ﭜ",
+          "translation": {
+            "text": "punish them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "muʿadhibuhum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82292,
+          "position": 12,
+          "audio_url": "wbw/007_164_013.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭝ",
+          "page_number": 172,
+          "line_number": 2,
+          "text": "ﭝ",
+          "translation": {
+            "text": "(with) a punishment",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿadhāban",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82293,
+          "position": 13,
+          "audio_url": "wbw/007_164_014.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭞﭟ",
+          "page_number": 172,
+          "line_number": 2,
+          "text": "ﭞﭟ",
+          "translation": {
+            "text": "severe",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "shadīdan",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82295,
+          "position": 14,
+          "audio_url": "wbw/007_164_016.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭠ",
+          "page_number": 172,
+          "line_number": 2,
+          "text": "ﭠ",
+          "translation": {
+            "text": "They said",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "qālū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82296,
+          "position": 15,
+          "audio_url": "wbw/007_164_017.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭡ",
+          "page_number": 172,
+          "line_number": 2,
+          "text": "ﭡ",
+          "translation": {
+            "text": "To be absolved",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "maʿdhiratan",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82297,
+          "position": 16,
+          "audio_url": "wbw/007_164_018.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭢ",
+          "page_number": 172,
+          "line_number": 2,
+          "text": "ﭢ",
+          "translation": {
+            "text": "before",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ilā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82298,
+          "position": 17,
+          "audio_url": "wbw/007_164_019.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭣ",
+          "page_number": 172,
+          "line_number": 2,
+          "text": "ﭣ",
+          "translation": {
+            "text": "your Lord",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "rabbikum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82299,
+          "position": 18,
+          "audio_url": "wbw/007_164_020.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭤ",
+          "page_number": 172,
+          "line_number": 2,
+          "text": "ﭤ",
+          "translation": {
+            "text": "and that they may",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "walaʿallahum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82300,
+          "position": 19,
+          "audio_url": "wbw/007_164_021.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭥ",
+          "page_number": 172,
+          "line_number": 2,
+          "text": "ﭥ",
+          "translation": {
+            "text": "become righteous",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yattaqūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82301,
+          "position": 20,
+          "audio_url": null,
+          "char_type_name": "end",
+          "code_v1": "ﭦ",
+          "page_number": 172,
+          "line_number": 2,
+          "text": "ﭦ",
+          "translation": {
+            "text": "(164)",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": null,
+            "language_name": "english"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1119,
+      "verse_number": 165,
+      "verse_key": "7:165",
+      "hizb_number": 17,
+      "rub_el_hizb_number": 68,
+      "ruku_number": 142,
+      "manzil_number": 2,
+      "sajdah_number": null,
+      "text_uthmani": "فَلَمَّا نَسُوا۟ مَا ذُكِّرُوا۟ بِهِۦٓ أَنجَيْنَا ٱلَّذِينَ يَنْهَوْنَ عَنِ ٱلسُّوٓءِ وَأَخَذْنَا ٱلَّذِينَ ظَلَمُوا۟ بِعَذَابٍۭ بَـِٔيسٍۭ بِمَا كَانُوا۟ يَفْسُقُونَ",
+      "text_indopak": "فَلَمَّا نَسُوۡا مَا ذُكِّرُوۡا بِهٖۤ اَنۡجَيۡنَا الَّذِيۡنَ يَنۡهَوۡنَ عَنِ السُّوۡۤءِ وَاَخَذۡنَا الَّذِيۡنَ ظَلَمُوۡا بِعَذَابٍۭ بَـِٕيۡسٍۢ بِمَا كَانُوۡا يَفۡسُقُوۡنَ‏",
+      "page_number": 172,
+      "juz_number": 9,
+      "words": [
+        {
+          "id": 82350,
+          "position": 1,
+          "audio_url": "wbw/007_165_001.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭧ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭧ",
+          "translation": {
+            "text": "So when",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "falammā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82351,
+          "position": 2,
+          "audio_url": "wbw/007_165_002.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭨ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭨ",
+          "translation": {
+            "text": "they forgot",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "nasū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82352,
+          "position": 3,
+          "audio_url": "wbw/007_165_003.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭩ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭩ",
+          "translation": {
+            "text": "what",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "mā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82353,
+          "position": 4,
+          "audio_url": "wbw/007_165_004.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭪ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭪ",
+          "translation": {
+            "text": "they had been reminded",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "dhukkirū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82354,
+          "position": 5,
+          "audio_url": "wbw/007_165_005.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭫ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭫ",
+          "translation": {
+            "text": "with [it]",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "bihi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82355,
+          "position": 6,
+          "audio_url": "wbw/007_165_006.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭬ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭬ",
+          "translation": {
+            "text": "We saved",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "anjaynā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82356,
+          "position": 7,
+          "audio_url": "wbw/007_165_007.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭭ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭭ",
+          "translation": {
+            "text": "those who",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "alladhīna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82357,
+          "position": 8,
+          "audio_url": "wbw/007_165_008.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭮ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭮ",
+          "translation": {
+            "text": "forbade",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yanhawna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82358,
+          "position": 9,
+          "audio_url": "wbw/007_165_009.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭯ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭯ",
+          "translation": {
+            "text": "[from]",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿani",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82359,
+          "position": 10,
+          "audio_url": "wbw/007_165_010.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭰ",
+          "page_number": 172,
+          "line_number": 3,
+          "text": "ﭰ",
+          "translation": {
+            "text": "the evil",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-sūi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82360,
+          "position": 11,
+          "audio_url": "wbw/007_165_011.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭱ",
+          "page_number": 172,
+          "line_number": 4,
+          "text": "ﭱ",
+          "translation": {
+            "text": "and We seized",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wa-akhadhnā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82361,
+          "position": 12,
+          "audio_url": "wbw/007_165_012.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭲ",
+          "page_number": 172,
+          "line_number": 4,
+          "text": "ﭲ",
+          "translation": {
+            "text": "those who",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "alladhīna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82362,
+          "position": 13,
+          "audio_url": "wbw/007_165_013.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭳ",
+          "page_number": 172,
+          "line_number": 4,
+          "text": "ﭳ",
+          "translation": {
+            "text": "wronged",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ẓalamū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82363,
+          "position": 14,
+          "audio_url": "wbw/007_165_014.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭴ",
+          "page_number": 172,
+          "line_number": 4,
+          "text": "ﭴ",
+          "translation": {
+            "text": "with a punishment",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "biʿadhābin",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82364,
+          "position": 15,
+          "audio_url": "wbw/007_165_015.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭵ",
+          "page_number": 172,
+          "line_number": 4,
+          "text": "ﭵ",
+          "translation": {
+            "text": "wretched",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "baīsin",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82365,
+          "position": 16,
+          "audio_url": "wbw/007_165_016.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭶ",
+          "page_number": 172,
+          "line_number": 4,
+          "text": "ﭶ",
+          "translation": {
+            "text": "because",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "bimā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82366,
+          "position": 17,
+          "audio_url": "wbw/007_165_017.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭷ",
+          "page_number": 172,
+          "line_number": 4,
+          "text": "ﭷ",
+          "translation": {
+            "text": "they were",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "kānū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82367,
+          "position": 18,
+          "audio_url": "wbw/007_165_018.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭸ",
+          "page_number": 172,
+          "line_number": 4,
+          "text": "ﭸ",
+          "translation": {
+            "text": "defiantly disobeying",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yafsuqūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82368,
+          "position": 19,
+          "audio_url": null,
+          "char_type_name": "end",
+          "code_v1": "ﭹ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﭹ",
+          "translation": {
+            "text": "(165)",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": null,
+            "language_name": "english"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1120,
+      "verse_number": 166,
+      "verse_key": "7:166",
+      "hizb_number": 17,
+      "rub_el_hizb_number": 68,
+      "ruku_number": 142,
+      "manzil_number": 2,
+      "sajdah_number": null,
+      "text_uthmani": "فَلَمَّا عَتَوْا۟ عَن مَّا نُهُوا۟ عَنْهُ قُلْنَا لَهُمْ كُونُوا۟ قِرَدَةً خَـٰسِـِٔينَ",
+      "text_indopak": "فَلَمَّا عَتَوۡا عَنۡ مَّا نُهُوۡا عَنۡهُ قُلۡنَا لَهُمۡ كُوۡنُوۡا قِرَدَةً خٰسِـٮِٕیْنَ‏",
+      "page_number": 172,
+      "juz_number": 9,
+      "words": [
+        {
+          "id": 82493,
+          "position": 1,
+          "audio_url": "wbw/007_166_001.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭺ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﭺ",
+          "translation": {
+            "text": "So when",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "falammā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82494,
+          "position": 2,
+          "audio_url": "wbw/007_166_002.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭻ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﭻ",
+          "translation": {
+            "text": "they exceeded all bounds",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿataw",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82495,
+          "position": 3,
+          "audio_url": "wbw/007_166_003.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭼ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﭼ",
+          "translation": {
+            "text": "about",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿan",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82496,
+          "position": 4,
+          "audio_url": "wbw/007_166_004.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭽ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﭽ",
+          "translation": {
+            "text": "what",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "mā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82497,
+          "position": 5,
+          "audio_url": "wbw/007_166_005.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭾ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﭾ",
+          "translation": {
+            "text": "they were forbidden",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "nuhū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82498,
+          "position": 6,
+          "audio_url": "wbw/007_166_006.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﭿ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﭿ",
+          "translation": {
+            "text": "from it",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿanhu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82499,
+          "position": 7,
+          "audio_url": "wbw/007_166_007.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮀ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﮀ",
+          "translation": {
+            "text": "We said",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "qul'nā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82500,
+          "position": 8,
+          "audio_url": "wbw/007_166_008.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮁ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﮁ",
+          "translation": {
+            "text": "to them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "lahum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82501,
+          "position": 9,
+          "audio_url": "wbw/007_166_009.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮂ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﮂ",
+          "translation": {
+            "text": "Be",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "kūnū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82502,
+          "position": 10,
+          "audio_url": "wbw/007_166_010.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮃ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﮃ",
+          "translation": {
+            "text": "apes",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "qiradatan",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82503,
+          "position": 11,
+          "audio_url": "wbw/007_166_011.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮄ",
+          "page_number": 172,
+          "line_number": 5,
+          "text": "ﮄ",
+          "translation": {
+            "text": "despised",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "khāsiīna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82504,
+          "position": 12,
+          "audio_url": null,
+          "char_type_name": "end",
+          "code_v1": "ﮅ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮅ",
+          "translation": {
+            "text": "(166)",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": null,
+            "language_name": "english"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1121,
+      "verse_number": 167,
+      "verse_key": "7:167",
+      "hizb_number": 17,
+      "rub_el_hizb_number": 68,
+      "ruku_number": 142,
+      "manzil_number": 2,
+      "sajdah_number": null,
+      "text_uthmani": "وَإِذْ تَأَذَّنَ رَبُّكَ لَيَبْعَثَنَّ عَلَيْهِمْ إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ مَن يَسُومُهُمْ سُوٓءَ ٱلْعَذَابِ ۗ إِنَّ رَبَّكَ لَسَرِيعُ ٱلْعِقَابِ ۖ وَإِنَّهُۥ لَغَفُورٌ رَّحِيمٌ",
+      "text_indopak": "وَاِذۡ تَاَذَّنَ رَبُّكَ لَيَبۡعَثَنَّ عَلَيۡهِمۡ اِلٰى يَوۡمِ الۡقِيٰمَةِ مَنۡ يَّسُوۡمُهُمۡ سُوۡٓءَ الۡعَذَابِ​ ؕ اِنَّ رَبَّكَ لَسَرِيۡعُ الۡعِقَابِ ​ ​ۖۚ وَاِنَّهٗ لَـغَفُوۡرٌ رَّحِيۡمٌ‏",
+      "page_number": 172,
+      "juz_number": 9,
+      "words": [
+        {
+          "id": 82547,
+          "position": 1,
+          "audio_url": "wbw/007_167_001.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮆ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮆ",
+          "translation": {
+            "text": "And when",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wa-idh",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82548,
+          "position": 2,
+          "audio_url": "wbw/007_167_002.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮇ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮇ",
+          "translation": {
+            "text": "declared",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ta-adhana",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82549,
+          "position": 3,
+          "audio_url": "wbw/007_167_003.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮈ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮈ",
+          "translation": {
+            "text": "your Lord",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "rabbuka",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82550,
+          "position": 4,
+          "audio_url": "wbw/007_167_004.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮉ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮉ",
+          "translation": {
+            "text": "that He would surely send",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "layabʿathanna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82551,
+          "position": 5,
+          "audio_url": "wbw/007_167_005.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮊ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮊ",
+          "translation": {
+            "text": "upon them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿalayhim",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82552,
+          "position": 6,
+          "audio_url": "wbw/007_167_006.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮋ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮋ",
+          "translation": {
+            "text": "till",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ilā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82553,
+          "position": 7,
+          "audio_url": "wbw/007_167_007.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮌ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮌ",
+          "translation": {
+            "text": "(the) Day",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yawmi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82554,
+          "position": 8,
+          "audio_url": "wbw/007_167_008.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮍ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮍ",
+          "translation": {
+            "text": "(of) the Resurrection",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-qiyāmati",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82555,
+          "position": 9,
+          "audio_url": "wbw/007_167_009.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮎ",
+          "page_number": 172,
+          "line_number": 6,
+          "text": "ﮎ",
+          "translation": {
+            "text": "(those) who",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "man",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82556,
+          "position": 10,
+          "audio_url": "wbw/007_167_010.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮏ",
+          "page_number": 172,
+          "line_number": 7,
+          "text": "ﮏ",
+          "translation": {
+            "text": "would afflict them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yasūmuhum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82557,
+          "position": 11,
+          "audio_url": "wbw/007_167_011.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮐ",
+          "page_number": 172,
+          "line_number": 7,
+          "text": "ﮐ",
+          "translation": {
+            "text": "(with) a grievous",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "sūa",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82558,
+          "position": 12,
+          "audio_url": "wbw/007_167_012.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮑﮒ",
+          "page_number": 172,
+          "line_number": 7,
+          "text": "ﮑﮒ",
+          "translation": {
+            "text": "[the] punishment",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-ʿadhābi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82560,
+          "position": 13,
+          "audio_url": "wbw/007_167_014.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮓ",
+          "page_number": 172,
+          "line_number": 7,
+          "text": "ﮓ",
+          "translation": {
+            "text": "Indeed",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "inna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82561,
+          "position": 14,
+          "audio_url": "wbw/007_167_015.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮔ",
+          "page_number": 172,
+          "line_number": 7,
+          "text": "ﮔ",
+          "translation": {
+            "text": "your Lord",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "rabbaka",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82562,
+          "position": 15,
+          "audio_url": "wbw/007_167_016.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮕ",
+          "page_number": 172,
+          "line_number": 7,
+          "text": "ﮕ",
+          "translation": {
+            "text": "(is) surely swift",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "lasarīʿu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82563,
+          "position": 16,
+          "audio_url": "wbw/007_167_017.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮖﮗ",
+          "page_number": 172,
+          "line_number": 7,
+          "text": "ﮖﮗ",
+          "translation": {
+            "text": "(in) the retribution",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-ʿiqābi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82565,
+          "position": 17,
+          "audio_url": "wbw/007_167_019.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮘ",
+          "page_number": 172,
+          "line_number": 7,
+          "text": "ﮘ",
+          "translation": {
+            "text": "but indeed, He",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wa-innahu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82566,
+          "position": 18,
+          "audio_url": "wbw/007_167_020.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮙ",
+          "page_number": 172,
+          "line_number": 8,
+          "text": "ﮙ",
+          "translation": {
+            "text": "(is) surely Oft-Forgiving",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "laghafūrun",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82567,
+          "position": 19,
+          "audio_url": "wbw/007_167_021.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮚ",
+          "page_number": 172,
+          "line_number": 8,
+          "text": "ﮚ",
+          "translation": {
+            "text": "Most Merciful",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "raḥīmun",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82568,
+          "position": 20,
+          "audio_url": null,
+          "char_type_name": "end",
+          "code_v1": "ﮛ",
+          "page_number": 172,
+          "line_number": 8,
+          "text": "ﮛ",
+          "translation": {
+            "text": "(167)",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": null,
+            "language_name": "english"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1122,
+      "verse_number": 168,
+      "verse_key": "7:168",
+      "hizb_number": 17,
+      "rub_el_hizb_number": 68,
+      "ruku_number": 142,
+      "manzil_number": 2,
+      "sajdah_number": null,
+      "text_uthmani": "وَقَطَّعْنَـٰهُمْ فِى ٱلْأَرْضِ أُمَمًا ۖ مِّنْهُمُ ٱلصَّـٰلِحُونَ وَمِنْهُمْ دُونَ ذَٰلِكَ ۖ وَبَلَوْنَـٰهُم بِٱلْحَسَنَـٰتِ وَٱلسَّيِّـَٔاتِ لَعَلَّهُمْ يَرْجِعُونَ",
+      "text_indopak": "وَقَطَّعۡنٰهُمۡ فِى الۡاَرۡضِ اُمَمًا​ ۚ مِنۡهُمُ الصّٰلِحُوۡنَ وَمِنۡهُمۡ دُوۡنَ ذٰ لِكَ​ وَبَلَوۡنٰهُمۡ بِالۡحَسَنٰتِ وَالسَّيِّاٰتِ لَعَلَّهُمۡ يَرۡجِعُوۡنَ‏ ﻿﻿",
+      "page_number": 172,
+      "juz_number": 9,
+      "words": [
+        {
+          "id": 82641,
+          "position": 1,
+          "audio_url": "wbw/007_168_001.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮜ",
+          "page_number": 172,
+          "line_number": 8,
+          "text": "ﮜ",
+          "translation": {
+            "text": "And We divided them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "waqaṭṭaʿnāhum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82642,
+          "position": 2,
+          "audio_url": "wbw/007_168_002.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮝ",
+          "page_number": 172,
+          "line_number": 8,
+          "text": "ﮝ",
+          "translation": {
+            "text": "in",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "fī",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82643,
+          "position": 3,
+          "audio_url": "wbw/007_168_003.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮞ",
+          "page_number": 172,
+          "line_number": 8,
+          "text": "ﮞ",
+          "translation": {
+            "text": "the earth",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-arḍi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82644,
+          "position": 4,
+          "audio_url": "wbw/007_168_004.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮟﮠ",
+          "page_number": 172,
+          "line_number": 8,
+          "text": "ﮟﮠ",
+          "translation": {
+            "text": "(as) nations",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "umaman",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82646,
+          "position": 5,
+          "audio_url": "wbw/007_168_006.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮡ",
+          "page_number": 172,
+          "line_number": 8,
+          "text": "ﮡ",
+          "translation": {
+            "text": "Among them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "min'humu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82647,
+          "position": 6,
+          "audio_url": "wbw/007_168_007.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮢ",
+          "page_number": 172,
+          "line_number": 9,
+          "text": "ﮢ",
+          "translation": {
+            "text": "(are) the righteous",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-ṣāliḥūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82648,
+          "position": 7,
+          "audio_url": "wbw/007_168_008.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮣ",
+          "page_number": 172,
+          "line_number": 9,
+          "text": "ﮣ",
+          "translation": {
+            "text": "and among them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wamin'hum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82649,
+          "position": 8,
+          "audio_url": "wbw/007_168_009.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮤ",
+          "page_number": 172,
+          "line_number": 9,
+          "text": "ﮤ",
+          "translation": {
+            "text": "(are) other than",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "dūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82650,
+          "position": 9,
+          "audio_url": "wbw/007_168_010.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮥﮦ",
+          "page_number": 172,
+          "line_number": 9,
+          "text": "ﮥﮦ",
+          "translation": {
+            "text": "that",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "dhālika",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82652,
+          "position": 10,
+          "audio_url": "wbw/007_168_012.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮧ",
+          "page_number": 172,
+          "line_number": 9,
+          "text": "ﮧ",
+          "translation": {
+            "text": "And We tested them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wabalawnāhum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82653,
+          "position": 11,
+          "audio_url": "wbw/007_168_013.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮨ",
+          "page_number": 172,
+          "line_number": 9,
+          "text": "ﮨ",
+          "translation": {
+            "text": "with the good",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "bil-ḥasanāti",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82654,
+          "position": 12,
+          "audio_url": "wbw/007_168_014.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮩ",
+          "page_number": 172,
+          "line_number": 10,
+          "text": "ﮩ",
+          "translation": {
+            "text": "and the bad",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wal-sayiāti",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82655,
+          "position": 13,
+          "audio_url": "wbw/007_168_015.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮪ",
+          "page_number": 172,
+          "line_number": 10,
+          "text": "ﮪ",
+          "translation": {
+            "text": "so that they may",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "laʿallahum",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82656,
+          "position": 14,
+          "audio_url": "wbw/007_168_016.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮫ",
+          "page_number": 172,
+          "line_number": 10,
+          "text": "ﮫ",
+          "translation": {
+            "text": "return",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yarjiʿūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82657,
+          "position": 15,
+          "audio_url": null,
+          "char_type_name": "end",
+          "code_v1": "ﮬ",
+          "page_number": 172,
+          "line_number": 10,
+          "text": "ﮬ",
+          "translation": {
+            "text": "(168)",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": null,
+            "language_name": "english"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1123,
+      "verse_number": 169,
+      "verse_key": "7:169",
+      "hizb_number": 17,
+      "rub_el_hizb_number": 68,
+      "ruku_number": 142,
+      "manzil_number": 2,
+      "sajdah_number": null,
+      "text_uthmani": "فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ وَرِثُوا۟ ٱلْكِتَـٰبَ يَأْخُذُونَ عَرَضَ هَـٰذَا ٱلْأَدْنَىٰ وَيَقُولُونَ سَيُغْفَرُ لَنَا وَإِن يَأْتِهِمْ عَرَضٌ مِّثْلُهُۥ يَأْخُذُوهُ ۚ أَلَمْ يُؤْخَذْ عَلَيْهِم مِّيثَـٰقُ ٱلْكِتَـٰبِ أَن لَّا يَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ وَدَرَسُوا۟ مَا فِيهِ ۗ وَٱلدَّارُ ٱلْـَٔاخِرَةُ خَيْرٌ لِّلَّذِينَ يَتَّقُونَ ۗ أَفَلَا تَعْقِلُونَ",
+      "text_indopak": "فَخَلَفَ مِنۡۢ بَعۡدِهِمۡ خَلۡفٌ وَّرِثُوا الۡكِتٰبَ يَاۡخُذُوۡنَ عَرَضَ هٰذَا الۡاَدۡنٰى وَيَقُوۡلُوۡنَ سَيُغۡفَرُ لَـنَا​ ۚ وَاِنۡ يَّاۡتِهِمۡ عَرَضٌ مِّثۡلُهٗ يَاۡخُذُوۡهُ​ ؕ اَلَمۡ يُؤۡخَذۡ عَلَيۡهِمۡ مِّيۡثَاقُ الۡـكِتٰبِ اَنۡ لَّا يَقُوۡلُوۡا عَلَى اللّٰهِ اِلَّا الۡحَـقَّ وَدَرَسُوۡا مَا فِيۡهِ​ ؕ وَالدَّارُ الۡاٰخِرَةُ خَيۡرٌ لِّـلَّذِيۡنَ يَتَّقُوۡنَ​ ؕ اَفَلَا تَعۡقِلُوۡنَ‏",
+      "page_number": 172,
+      "juz_number": 9,
+      "words": [
+        {
+          "id": 82764,
+          "position": 1,
+          "audio_url": "wbw/007_169_001.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮭ",
+          "page_number": 172,
+          "line_number": 10,
+          "text": "ﮭ",
+          "translation": {
+            "text": "Then succeeded",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "fakhalafa",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82765,
+          "position": 2,
+          "audio_url": "wbw/007_169_002.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮮ",
+          "page_number": 172,
+          "line_number": 10,
+          "text": "ﮮ",
+          "translation": {
+            "text": "from",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "min",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82766,
+          "position": 3,
+          "audio_url": "wbw/007_169_003.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮯ",
+          "page_number": 172,
+          "line_number": 10,
+          "text": "ﮯ",
+          "translation": {
+            "text": "after them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "baʿdihim",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82767,
+          "position": 4,
+          "audio_url": "wbw/007_169_004.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮰ",
+          "page_number": 172,
+          "line_number": 10,
+          "text": "ﮰ",
+          "translation": {
+            "text": "successors",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "khalfun",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82768,
+          "position": 5,
+          "audio_url": "wbw/007_169_005.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﮱ",
+          "page_number": 172,
+          "line_number": 11,
+          "text": "ﮱ",
+          "translation": {
+            "text": "(who) inherited",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "warithū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82769,
+          "position": 6,
+          "audio_url": "wbw/007_169_006.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯓ",
+          "page_number": 172,
+          "line_number": 11,
+          "text": "ﯓ",
+          "translation": {
+            "text": "the Book",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-kitāba",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82770,
+          "position": 7,
+          "audio_url": "wbw/007_169_007.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯔ",
+          "page_number": 172,
+          "line_number": 11,
+          "text": "ﯔ",
+          "translation": {
+            "text": "taking",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yakhudhūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82771,
+          "position": 8,
+          "audio_url": "wbw/007_169_008.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯕ",
+          "page_number": 172,
+          "line_number": 11,
+          "text": "ﯕ",
+          "translation": {
+            "text": "goods",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿaraḍa",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82772,
+          "position": 9,
+          "audio_url": "wbw/007_169_009.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯖ",
+          "page_number": 172,
+          "line_number": 11,
+          "text": "ﯖ",
+          "translation": {
+            "text": "(of) this",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "hādhā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82773,
+          "position": 10,
+          "audio_url": "wbw/007_169_010.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯗ",
+          "page_number": 172,
+          "line_number": 11,
+          "text": "ﯗ",
+          "translation": {
+            "text": "the lower (life)",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-adnā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82774,
+          "position": 11,
+          "audio_url": "wbw/007_169_011.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯘ",
+          "page_number": 172,
+          "line_number": 11,
+          "text": "ﯘ",
+          "translation": {
+            "text": "and they say",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wayaqūlūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82775,
+          "position": 12,
+          "audio_url": "wbw/007_169_012.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯙ",
+          "page_number": 172,
+          "line_number": 11,
+          "text": "ﯙ",
+          "translation": {
+            "text": "It will be forgiven",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "sayugh'faru",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82776,
+          "position": 13,
+          "audio_url": "wbw/007_169_013.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯚ",
+          "page_number": 172,
+          "line_number": 11,
+          "text": "ﯚ",
+          "translation": {
+            "text": "for us",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "lanā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82777,
+          "position": 14,
+          "audio_url": "wbw/007_169_014.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯛ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯛ",
+          "translation": {
+            "text": "And if",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wa-in",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82778,
+          "position": 15,
+          "audio_url": "wbw/007_169_015.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯜ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯜ",
+          "translation": {
+            "text": "comes to them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yatihim",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82779,
+          "position": 16,
+          "audio_url": "wbw/007_169_016.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯝ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯝ",
+          "translation": {
+            "text": "goods",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿaraḍun",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82780,
+          "position": 17,
+          "audio_url": "wbw/007_169_017.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯞ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯞ",
+          "translation": {
+            "text": "similar to it",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "mith'luhu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82781,
+          "position": 18,
+          "audio_url": "wbw/007_169_018.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯟﯠ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯟﯠ",
+          "translation": {
+            "text": "they will take it",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yakhudhūhu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82783,
+          "position": 19,
+          "audio_url": "wbw/007_169_020.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯡ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯡ",
+          "translation": {
+            "text": "Was not",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "alam",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82784,
+          "position": 20,
+          "audio_url": "wbw/007_169_021.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯢ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯢ",
+          "translation": {
+            "text": "taken",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yu'khadh",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82785,
+          "position": 21,
+          "audio_url": "wbw/007_169_022.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯣ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯣ",
+          "translation": {
+            "text": "on them",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿalayhim",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82786,
+          "position": 22,
+          "audio_url": "wbw/007_169_023.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯤ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯤ",
+          "translation": {
+            "text": "Covenant",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "mīthāqu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82787,
+          "position": 23,
+          "audio_url": "wbw/007_169_024.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯥ",
+          "page_number": 172,
+          "line_number": 12,
+          "text": "ﯥ",
+          "translation": {
+            "text": "(of) the Book",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-kitābi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82788,
+          "position": 24,
+          "audio_url": "wbw/007_169_025.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯦ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯦ",
+          "translation": {
+            "text": "that",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "an",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82789,
+          "position": 25,
+          "audio_url": "wbw/007_169_026.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯧ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯧ",
+          "translation": {
+            "text": "not",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "lā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82790,
+          "position": 26,
+          "audio_url": "wbw/007_169_027.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯨ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯨ",
+          "translation": {
+            "text": "they will say",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yaqūlū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82791,
+          "position": 27,
+          "audio_url": "wbw/007_169_028.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯩ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯩ",
+          "translation": {
+            "text": "about",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ʿalā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82792,
+          "position": 28,
+          "audio_url": "wbw/007_169_029.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯪ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯪ",
+          "translation": {
+            "text": "Allah",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-lahi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82793,
+          "position": 29,
+          "audio_url": "wbw/007_169_030.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯫ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯫ",
+          "translation": {
+            "text": "except",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "illā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82794,
+          "position": 30,
+          "audio_url": "wbw/007_169_031.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯬ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯬ",
+          "translation": {
+            "text": "the truth",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-ḥaqa",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82795,
+          "position": 31,
+          "audio_url": "wbw/007_169_032.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯭ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯭ",
+          "translation": {
+            "text": "while they studied",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wadarasū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82796,
+          "position": 32,
+          "audio_url": "wbw/007_169_033.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯮ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯮ",
+          "translation": {
+            "text": "what",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "mā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82797,
+          "position": 33,
+          "audio_url": "wbw/007_169_034.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯯﯰ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯯﯰ",
+          "translation": {
+            "text": "(is) in it",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "fīhi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82799,
+          "position": 34,
+          "audio_url": "wbw/007_169_036.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯱ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯱ",
+          "translation": {
+            "text": "And the home",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wal-dāru",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82800,
+          "position": 35,
+          "audio_url": "wbw/007_169_037.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯲ",
+          "page_number": 172,
+          "line_number": 13,
+          "text": "ﯲ",
+          "translation": {
+            "text": "(of) the Hereafter",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-ākhiratu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82801,
+          "position": 36,
+          "audio_url": "wbw/007_169_038.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯳ",
+          "page_number": 172,
+          "line_number": 14,
+          "text": "ﯳ",
+          "translation": {
+            "text": "(is) better",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "khayrun",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82802,
+          "position": 37,
+          "audio_url": "wbw/007_169_039.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯴ",
+          "page_number": 172,
+          "line_number": 14,
+          "text": "ﯴ",
+          "translation": {
+            "text": "for those who",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "lilladhīna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82803,
+          "position": 38,
+          "audio_url": "wbw/007_169_040.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯵﯶ",
+          "page_number": 172,
+          "line_number": 14,
+          "text": "ﯵﯶ",
+          "translation": {
+            "text": "fear Allah",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yattaqūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82805,
+          "position": 39,
+          "audio_url": "wbw/007_169_042.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯷ",
+          "page_number": 172,
+          "line_number": 14,
+          "text": "ﯷ",
+          "translation": {
+            "text": "So will not",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "afalā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82806,
+          "position": 40,
+          "audio_url": "wbw/007_169_043.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯸ",
+          "page_number": 172,
+          "line_number": 14,
+          "text": "ﯸ",
+          "translation": {
+            "text": "you use intellect",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "taʿqilūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82807,
+          "position": 41,
+          "audio_url": null,
+          "char_type_name": "end",
+          "code_v1": "ﯹ",
+          "page_number": 172,
+          "line_number": 14,
+          "text": "ﯹ",
+          "translation": {
+            "text": "(169)",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": null,
+            "language_name": "english"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1124,
+      "verse_number": 170,
+      "verse_key": "7:170",
+      "hizb_number": 17,
+      "rub_el_hizb_number": 68,
+      "ruku_number": 142,
+      "manzil_number": 2,
+      "sajdah_number": null,
+      "text_uthmani": "وَٱلَّذِينَ يُمَسِّكُونَ بِٱلْكِتَـٰبِ وَأَقَامُوا۟ ٱلصَّلَوٰةَ إِنَّا لَا نُضِيعُ أَجْرَ ٱلْمُصْلِحِينَ",
+      "text_indopak": "وَالَّذِيۡنَ يُمَسِّكُوۡنَ بِالۡـكِتٰبِ وَاَقَامُوا الصَّلٰوةَ ؕ اِنَّا لَا نُضِيۡعُ اَجۡرَ الۡمُصۡلِحِيۡنَ‏",
+      "page_number": 172,
+      "juz_number": 9,
+      "words": [
+        {
+          "id": 82808,
+          "position": 1,
+          "audio_url": "wbw/007_170_001.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯺ",
+          "page_number": 172,
+          "line_number": 14,
+          "text": "ﯺ",
+          "translation": {
+            "text": "And those who",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wa-alladhīna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82809,
+          "position": 2,
+          "audio_url": "wbw/007_170_002.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯻ",
+          "page_number": 172,
+          "line_number": 14,
+          "text": "ﯻ",
+          "translation": {
+            "text": "hold fast",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "yumassikūna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82810,
+          "position": 3,
+          "audio_url": "wbw/007_170_003.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯼ",
+          "page_number": 172,
+          "line_number": 15,
+          "text": "ﯼ",
+          "translation": {
+            "text": "to the Book",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "bil-kitābi",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82811,
+          "position": 4,
+          "audio_url": "wbw/007_170_004.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯽ",
+          "page_number": 172,
+          "line_number": 15,
+          "text": "ﯽ",
+          "translation": {
+            "text": "and establish",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "wa-aqāmū",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82812,
+          "position": 5,
+          "audio_url": "wbw/007_170_005.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯾ",
+          "page_number": 172,
+          "line_number": 15,
+          "text": "ﯾ",
+          "translation": {
+            "text": "the prayer",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-ṣalata",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82813,
+          "position": 6,
+          "audio_url": "wbw/007_170_006.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﯿ",
+          "page_number": 172,
+          "line_number": 15,
+          "text": "ﯿ",
+          "translation": {
+            "text": "indeed, We",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "innā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82814,
+          "position": 7,
+          "audio_url": "wbw/007_170_007.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﰀ",
+          "page_number": 172,
+          "line_number": 15,
+          "text": "ﰀ",
+          "translation": {
+            "text": "(will) not",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "lā",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82815,
+          "position": 8,
+          "audio_url": "wbw/007_170_008.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﰁ",
+          "page_number": 172,
+          "line_number": 15,
+          "text": "ﰁ",
+          "translation": {
+            "text": "[We] let go waste",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "nuḍīʿu",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82816,
+          "position": 9,
+          "audio_url": "wbw/007_170_009.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﰂ",
+          "page_number": 172,
+          "line_number": 15,
+          "text": "ﰂ",
+          "translation": {
+            "text": "(the) reward",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "ajra",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82817,
+          "position": 10,
+          "audio_url": "wbw/007_170_010.mp3",
+          "char_type_name": "word",
+          "code_v1": "ﰃ",
+          "page_number": 172,
+          "line_number": 15,
+          "text": "ﰃ",
+          "translation": {
+            "text": "(of) the reformers",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": "l-muṣ'liḥīna",
+            "language_name": "english"
+          }
+        },
+        {
+          "id": 82818,
+          "position": 11,
+          "audio_url": null,
+          "char_type_name": "end",
+          "code_v1": "ﰄ",
+          "page_number": 172,
+          "line_number": 15,
+          "text": "ﰄ",
+          "translation": {
+            "text": "(170)",
+            "language_name": "english"
+          },
+          "transliteration": {
+            "text": null,
+            "language_name": "english"
+          }
+        }
+      ]
+    }
+  ]
+}

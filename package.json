@@ -1,0 +1,28 @@
+{
+  "name": "quran-reader-mobile-0.9",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "download:translations": "node scripts/download-translations.mjs",
+    "download:quran": "node scripts/download-quran-data.mjs",
+    "download:generate-verse-map": "node scripts/generate-verse-map.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@jest/globals": "^30.2.0",
+    "idb": "^8.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

@@ -1,0 +1,65 @@
+[
+    {
+        "id": 131,
+        "name": "Muhammad Asad",
+        "author_name": "Muhammad Asad",
+        "slug": "en.asad",
+        "language_name": "en"
+    },
+    {
+        "id": 20,
+        "name": "Muhammad Hamidullah",
+        "author_name": "Muhammad Hamidullah",
+        "slug": "fr.hamidullah",
+        "language_name": "fr"
+    },
+    {
+        "id": 85,
+        "name": "Julio Cortes",
+        "author_name": "Julio Cortes",
+        "slug": "es.cortes",
+        "language_name": "es"
+    },
+    {
+        "id": 21,
+        "name": "Amir Zaidan",
+        "author_name": "Amir Zaidan",
+        "slug": "de.zaidan",
+        "language_name": "de"
+    },
+    {
+        "id": 27,
+        "name": "Hamza Roberto Piccardo",
+        "author_name": "Hamza Roberto Piccardo",
+        "slug": "it.piccardo",
+        "language_name": "it"
+    },
+    {
+        "id": 30,
+        "name": "Samir El-Hayek",
+        "author_name": "Samir El-Hayek",
+        "slug": "pt.elhayek",
+        "language_name": "pt"
+    },
+    {
+        "id": 32,
+        "name": "Elmir Kuliev",
+        "author_name": "Elmir Kuliev",
+        "slug": "ru.kuliev",
+        "language_name": "ru"
+    },
+    {
+        "id": 18,
+        "name": "Ma Jian",
+        "author_name": "Ma Jian",
+        "slug": "zh.jian",
+        "language_name": "zh"
+    },
+    {
+        "id": 40,
+        "name": "Ahmed Ali",
+        "author_name": "Ahmed Ali",
+        "slug": "ur.ahmedali",
+        "language_name": "ur"
+    }
+]

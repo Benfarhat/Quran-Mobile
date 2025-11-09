@@ -1,0 +1,65 @@
+{
+  "en": [
+    {
+      "id": 131,
+      "name": "Dr. Mustafa Khattab",
+      "file": "en/131.json"
+    }
+  ],
+  "fr": [
+    {
+      "id": 20,
+      "name": "Muhammad Hamidullah",
+      "file": "fr/20.json"
+    }
+  ],
+  "es": [
+    {
+      "id": 85,
+      "name": "Abdel Ghani Navio",
+      "file": "es/85.json"
+    }
+  ],
+  "de": [
+    {
+      "id": 21,
+      "name": "Bubenheim & Elyas",
+      "file": "de/21.json"
+    }
+  ],
+  "it": [
+    {
+      "id": 27,
+      "name": "Othman al-Sharif",
+      "file": "it/27.json"
+    }
+  ],
+  "pt": [
+    {
+      "id": 30,
+      "name": "Samir El-Hayek",
+      "file": "pt/30.json"
+    }
+  ],
+  "ru": [
+    {
+      "id": 32,
+      "name": "Abu Adel",
+      "file": "ru/32.json"
+    }
+  ],
+  "zh": [
+    {
+      "id": 18,
+      "name": "Ma Jian",
+      "file": "zh/18.json"
+    }
+  ],
+  "ur": [
+    {
+      "id": 40,
+      "name": "Fateh Muhammad Jalandhry",
+      "file": "ur/40.json"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Quran Reader Mobile 0.9",
+  "description": "Votre compagnon coranique complet. Plongez dans le texte sacré avec une interface moderne et personnalisable. Naviguez sans effort entre une vue texte détaillée (arabe, traduction, translittération) et une magnifique vue image de type \"Mushaf\", parfaitement synchronisées. Personnalisez votre lecture, sauvegardez vos versets préférés et emportez le Coran partout avec vous, même sans connexion internet.",
+  "requestFramePermissions": []
+}
